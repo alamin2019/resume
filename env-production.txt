@@ -1,0 +1,14 @@
+# Production Environment Variables for Vercel
+# Copy these to your Vercel project environment variables
+
+# Gmail SMTP Configuration
+GMAIL_USER=alamin20192019@gmail.com
+GMAIL_APP_PASSWORD=aicw yslr rjns tygy
+
+# Next.js Configuration
+NODE_ENV=production
+NEXT_PUBLIC_SITE_URL=https://your-domain.vercel.app
+
+# Optional: Analytics (if you want to add them later)
+# NEXT_PUBLIC_GA_ID=your_google_analytics_id
+# NEXT_PUBLIC_GTM_ID=your_google_tag_manager_id
